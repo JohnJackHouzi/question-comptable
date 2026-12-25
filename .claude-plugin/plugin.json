@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "question-comptable",
+  "version": "1.0.0",
+  "description": "Pose une question de comptabilité, d'impôt, de TVA ou de cotisations : le plugin cherche la réponse dans les sources officielles du jour, calcule, cite et dit ce qui reste à confirmer. Pour tous les statuts.",
+  "author": { "name": "John Houzi", "url": "https://github.com/JohnJackHouzi" },
+  "license": "MIT",
+  "keywords": ["comptabilite", "tva", "impots", "urssaf", "micro-entreprise", "facture", "legifrance"]
+}

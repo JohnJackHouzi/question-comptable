@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "question-comptable",
+  "owner": { "name": "John Houzi", "url": "https://github.com/JohnJackHouzi" },
+  "metadata": { "description": "Des réponses comptables cherchées dans les sources officielles.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "question-comptable",
+      "source": "./",
+      "description": "Pose une question de comptabilité, d'impôt, de TVA ou de cotisations : le plugin cherche la réponse dans les sources officielles du jour, calcule, cite et dit ce qui reste à confirmer.",
+      "category": "productivity",
+      "keywords": ["comptabilite", "tva", "impots", "urssaf", "facture"]
+    }
+  ]
+}

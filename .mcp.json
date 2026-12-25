@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "droit-francais": { "type": "http", "url": "https://droit.studjoow.com/mcp" }
+  }
+}
